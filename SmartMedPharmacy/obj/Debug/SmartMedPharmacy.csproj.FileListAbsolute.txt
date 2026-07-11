@@ -1,0 +1,2 @@
+C:\Users\smlux\Music\SmartMedPharmacy\SmartMedPharmacy\obj\Debug\SmartMedPharmacy.csproj.AssemblyReference.cache
+C:\Users\smlux\Music\SmartMedPharmacy\SmartMedPharmacy\obj\Debug\SmartMedPharmacy.csproj.CoreCompileInputs.cache
